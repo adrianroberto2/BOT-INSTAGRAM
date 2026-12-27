@@ -1,0 +1,19 @@
+{
+  "name": "ig-comment-autoreply",
+  "version": "1.0.0",
+  "description": "Microserviço que envia Private Replies (Direct) e respostas públicas a comentários do Instagram com palavra-chave, via Instagram Graph API oficial.",
+  "main": "src/index.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}
